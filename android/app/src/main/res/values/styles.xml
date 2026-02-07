@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ✅ Theme أثناء الإقلاع (Splash / قبل أول فريم Flutter) -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <!-- خلفية الإقلاع -->
+        <item name="android:windowBackground">@drawable/launch_background</item>
+        <!-- ألوان الهوية -->
+        <item name="android:statusBarColor">#4F46E5</item>
+        <item name="android:navigationBarColor">#4F46E5</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+    <!-- ✅ Theme بعد الإقلاع (أثناء عمل التطبيق) -->
+    <style name="NormalTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <!-- خلفية عامة (تظهر خلف Flutter لو في أي فراغ) -->
+        <item name="android:windowBackground">#F7F7FB</item>
+        <!-- ألوان الهوية -->
+        <item name="android:statusBarColor">#4F46E5</item>
+        <item name="android:navigationBarColor">#4F46E5</item>
+    </style>
+</resources>
